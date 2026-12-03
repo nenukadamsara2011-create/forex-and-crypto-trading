@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="INFINEX – Your Gateway to Growth. Professional trading, business consultancy, and digital services for entrepreneurs in Sri Lanka. Founded by Nenuka Silva.">
+    <meta name="keywords" content="INFINEX, trading Sri Lanka, business consultancy, Nenuka Silva, financial education, digital business services">
+    <meta name="author" content="Nenuka Silva">
+    <meta property="og:title" content="INFINEX – Your Gateway to Growth">
+    <meta property="og:description" content="Empowering your business. Expanding your future.">
+    <meta property="og:type" content="website">
+    <title>INFINEX – Your Gateway to Growth</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon (inline SVG) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%231769FF'/%3E%3Cstop offset='100%25' stop-color='%23D6AD60'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M20 50c0-10 8-18 18-18s18 8 18 18-8 18-18 18-18-8-18-18zm26 0c0-10 8-18 18-18s18 8 18 18-8 18-18 18-18-8-18-18z' fill='url(%23g)'/%3E%3Cpath d='M50 75 L50 25 M35 40 L50 25 L65 40' stroke='%23D6AD60' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+
+    <!-- ============ LOADING SCREEN ============ -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <svg viewBox="0 0 120 120" class="loader-svg">
+                    <defs>
+                        <linearGradient id="loaderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#1769FF"/>
+                            <stop offset="100%" stop-color="#D6AD60"/>
+                        </linearGradient>
+                    </defs>
+                    <path class="loader-path" d="M25 60 C25 45 35 35 50 35 C65 35 75 45 75 60 C75 75 65 85 50 85 C35 85 25 75 25 60 M45 60 C45 45 55 35 70 35 C85 35 95 45 95 60 C95 75 85 85 70 85 C55 85 45 75 45 60" stroke="url(#loaderGrad)" stroke-width="3" fill="none"/>
+                    <path class="loader-arrow" d="M60 85 L60 35 M45 50 L60 35 L75 50" stroke="#D6AD60" stroke-width="3" fill="none" stroke-linecap="round"/>
+                </svg>
+            </div>
+            <div class="loader-text">INFINEX</div>
+            <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- ============ NAVIGATION ============ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <svg viewBox="0 0 120 60" class="logo-svg">
+                    <defs>
+                        <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#1769FF"/>
+                            <stop offset="100%" stop-color="#D6AD60"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M10 30 C10 20 18 12 28 12 C38 12 46 20 46 30 C46 40 38 48 28 48 C18 48 10 40 10 30 M24 30 C24 20 32 12 42 12 C52 12 60 20 60 30 C60 40 52 48 42 48 C32 48 24 40 24 30" stroke="url(#logoGrad)" stroke-width="2.5" fill="none"/>
+                    <path d="M35 48 L35 12 M25 22 L35 12 L45 22" stroke="#D6AD60" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                </svg>
+                <span class="logo-text">INFINEX</span>
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About Us</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#why" class="nav-link">Why Choose Us</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#contact" class="nav-cta">Get Started</a></li>
+            </ul>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-grid"></div>
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+            <div class="floating-shape shape-4"></div>
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>Sri Lanka's Premier Business Partner</span>
+                </div>
+                <h1 class="hero-title">
+                    Empowering Your Business.<br>
+                    <span class="gradient-text">Expanding Your Future.</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Your trusted destination for trading solutions and professional business services in Sri Lanka.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary">
+                        <span>Explore Our Services</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <span>Contact Us</span>
+                    </a>
+                </div>
+                <div class="hero-trust">
+                    <div class="trust-avatars">
+                        <div class="avatar" style="background: linear-gradient(135deg, #1769FF, #D6AD60);">N</div>
+                        <div class="avatar" style="background: linear-gradient(135deg, #D6AD60, #1769FF);">S</div>
+                        <div class="avatar" style="background: linear-gradient(135deg, #1769FF, #071426);">R</div>
+                        <div class="avatar" style="background: linear-gradient(135deg, #071426, #1769FF);">K</div>
+                    </div>
+                    <div class="trust-text">
+                        <strong>Trusted by growing businesses</strong>
+                        <span>across Sri Lanka</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-card card-main">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-label">Growth Index</span>
+                            <span class="card-value">+24.8%</span>
+                        </div>
+                    </div>
+                    <div class="card-chart">
+                        <svg viewBox="0 0 300 100" preserveAspectRatio="none">
+                            <defs>
+                                <linearGradient id="chartGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" stop-color="#D6AD60" stop-opacity="0.4"/>
+                                    <stop offset="100%" stop-color="#D6AD60" stop-opacity="0"/>
+                                </linearGradient>
+                            </defs>
+                            <path class="chart-area" d="M0,80 L30,70 L60,75 L90,55 L120,60 L150,40 L180,45 L210,30 L240,35 L270,20 L300,15 L300,100 L0,100 Z" fill="url(#chartGrad)"/>
+                            <path class="chart-line" d="M0,80 L30,70 L60,75 L90,55 L120,60 L150,40 L180,45 L210,30 L240,35 L270,20 L300,15" fill="none" stroke="#D6AD60" stroke-width="2.5"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="hero-card card-mini card-1">
+                    <i class="fas fa-shield-halved"></i>
+                    <div>
+                        <strong>Secure</strong>
+                        <span>Protected</span>
+                    </div>
+                </div>
+
+                <div class="hero-card card-mini card-2">
+                    <i class="fas fa-bolt"></i>
+                    <div>
+                        <strong>Fast</strong>
+                        <span>Execution</span>
+                    </div>
+                </div>
+
+                <div class="hero-card card-mini card-3">
+                    <i class="fas fa-globe"></i>
+                    <div>
+                        <strong>Global</strong>
+                        <span>Reach</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ============ STATS SECTION ============ -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-label">Clients Served</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-suffix">%</div>
+                    <div class="stat-label">Client Satisfaction</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="25">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-label">Expert Advisors</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="15">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-label">Years Combined Experience</div>
+                </div>
+            </div>
+            <p class="stats-note">* Figures represent our growing community and commitment to excellence.</p>
+        </div>
+    </section>
+
+    <!-- ============ SERVICES SECTION ============ -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Services</span>
+                <h2 class="section-title">Comprehensive Solutions for <span class="gradient-text">Modern Businesses</span></h2>
+                <p class="section-subtitle">We deliver expert services tailored to help Sri Lankan entrepreneurs and companies thrive in today's competitive market.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Trading Services</h3>
+                    <p>Trading-related guidance and services. Access market research, educational resources, and valuable trading knowledge and insights.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Market Research</li>
+                        <li><i class="fas fa-check"></i> Educational Resources</li>
+                        <li><i class="fas fa-check"></i> Trading Insights</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card featured">
+                    <div class="service-badge">Popular</div>
+                    <div class="service-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Business Consultancy</h3>
+                    <p>Comprehensive business development support, strategic planning, and growth strategies tailored to your unique needs.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Business Development</li>
+                        <li><i class="fas fa-check"></i> Strategic Planning</li>
+                        <li><i class="fas fa-check"></i> Growth Strategies</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Digital Business Services</h3>
+                    <p>Transform your business with cutting-edge digital solutions, online business support, and strategic digital marketing services.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Digital Solutions</li>
+                        <li><i class="fas fa-check"></i> Online Support</li>
+                        <li><i class="fas fa-check"></i> Digital Marketing</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Financial Education</h3>
+                    <p>Build financial literacy, master risk management, and develop investment awareness through our expert-led educational programs.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Financial Literacy</li>
+                        <li><i class="fas fa-check"></i> Risk Management</li>
+                        <li><i class="fas fa-check"></i> Investment Awareness</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Other Business Services</h3>
+                    <p>Customized business solutions, professional support, and access to unique business opportunities designed for your success.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Custom Solutions</li>
+                        <li><i class="fas fa-check"></i> Professional Support</li>
+                        <li><i class="fas fa-check"></i> Business Opportunities</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card cta-card">
+                    <h3>Need a Custom Solution?</h3>
+                    <p>Let's discuss how INFINEX can tailor our services to your specific business needs.</p>
+                    <a href="#contact" class="btn btn-primary">
+                        <span>Get in Touch</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual">
+                    <div class="about-image-wrapper">
+                        <div class="about-image">
+                            <div class="founder-placeholder">
+                                <i class="fas fa-user-tie"></i>
+                                <span>Founder Photo</span>
+                            </div>
+                        </div>
+                        <div class="about-decoration dec-1"></div>
+                        <div class="about-decoration dec-2"></div>
+                    </div>
+                    <div class="about-experience-card">
+                        <div class="exp-number">5+</div>
+                        <div class="exp-label">Years of<br>Vision</div>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <span class="section-tag">About INFINEX</span>
+                    <h2 class="section-title">Building Opportunities. <span class="gradient-text">Creating Success.</span></h2>
+                    <p class="about-intro">
+                        INFINEX is a forward-thinking business services company dedicated to empowering Sri Lankan entrepreneurs, traders, and businesses with modern solutions, professional guidance, and strategic insights.
+                    </p>
+
+                    <div class="vmv-grid">
+                        <div class="vmv-item">
+                            <div class="vmv-icon"><i class="fas fa-eye"></i></div>
+                            <h4>Our Vision</h4>
+                            <p>To become Sri Lanka's most trusted business partner, connecting local enterprises with global opportunities.</p>
+                        </div>
+                        <div class="vmv-item">
+                            <div class="vmv-icon"><i class="fas fa-bullseye"></i></div>
+                            <h4>Our Mission</h4>
+                            <p>To deliver innovative, transparent, and professional business services that drive real growth for our clients.</p>
+                        </div>
+                        <div class="vmv-item">
+                            <div class="vmv-icon"><i class="fas fa-heart"></i></div>
+                            <h4>Our Values</h4>
+                            <p>Integrity, innovation, excellence, and unwavering commitment to our clients' success.</p>
+                        </div>
+                    </div>
+
+                    <div class="founder-section">
+                        <div class="founder-quote">
+                            <i class="fas fa-quote-left"></i>
+                            <p>Founded by <strong>Nenuka Silva</strong>, INFINEX aims to create opportunities by connecting Sri Lankan individuals and businesses with modern trading knowledge and professional business solutions.</p>
+                        </div>
+                        <div class="founder-info">
+                            <div class="founder-avatar">NS</div>
+                            <div>
+                                <strong>Nenuka Silva</strong>
+                                <span>Founder & CEO, INFINEX</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ WHY CHOOSE US ============ -->
+    <section class="why" id="why">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Why Choose Us</span>
+                <h2 class="section-title">The INFINEX <span class="gradient-text">Advantage</span></h2>
+                <p class="section-subtitle">We combine local market understanding with international standards to deliver exceptional value.</p>
+            </div>
+
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-number">01</div>
+                    <div class="why-icon"><i class="fas fa-users"></i></div>
+                    <h3>Customer-Focused Solutions</h3>
+                    <p>Every service is tailored to your unique needs, goals, and business context.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">02</div>
+                    <div class="why-icon"><i class="fas fa-award"></i></div>
+                    <h3>Professional Approach</h3>
+                    <p>We maintain the highest standards of professionalism in every interaction and deliverable.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">03</div>
+                    <div class="why-icon"><i class="fas fa-shield-halved"></i></div>
+                    <h3>Transparency & Trust</h3>
+                    <p>Clear communication, honest guidance, and complete transparency in all our dealings.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">04</div>
+                    <div class="why-icon"><i class="fas fa-lightbulb"></i></div>
+                    <h3>Modern Business Strategies</h3>
+                    <p>Leveraging the latest tools, technologies, and methodologies for your success.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">05</div>
+                    <div class="why-icon"><i class="fas fa-gem"></i></div>
+                    <h3>Commitment to Quality</h3>
+                    <p>We never compromise on quality — excellence is embedded in everything we do.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">06</div>
+                    <div class="why-icon"><i class="fas fa-map-location-dot"></i></div>
+                    <h3>Sri Lankan Market Understanding</h3>
+                    <p>Deep knowledge of local dynamics, culture, and business landscape.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What Our <span class="gradient-text">Clients Say</span></h2>
+                <p class="section-subtitle">Sample testimonials — genuine client reviews will be featured soon.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"INFINEX helped me understand the fundamentals of trading with clarity and professionalism. Their educational approach is truly outstanding."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RK</div>
+                        <div>
+                            <strong>Ravindu K.</strong>
+                            <span>Entrepreneur, Colombo</span>
+                        </div>
+                    </div>
+                    <span class="sample-badge">Sample Review</span>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The business consultancy services transformed our strategy completely. We now have a clear roadmap for sustainable growth."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SP</div>
+                        <div>
+                            <strong>Sanduni P.</strong>
+                            <span>Small Business Owner, Kandy</span>
+                        </div>
+                    </div>
+                    <span class="sample-badge">Sample Review</span>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Professional, transparent, and genuinely invested in my success. INFINEX is a partner I can truly rely on."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">DM</div>
+                        <div>
+                            <strong>Dinesh M.</strong>
+                            <span>Trader, Galle</span>
+                        </div>
+                    </div>
+                    <span class="sample-badge">Sample Review</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FAQ SECTION ============ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+                <p class="section-subtitle">Everything you need to know about INFINEX and our services.</p>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is INFINEX?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>INFINEX is a professional business services company founded by Nenuka Silva, dedicated to empowering Sri Lankan entrepreneurs, traders, and businesses with modern trading knowledge, consultancy, and digital solutions.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What services do you provide?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We offer Trading Services, Business Consultancy, Digital Business Services, Financial Education, and customized business solutions tailored to your specific needs.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Can beginners use your services?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely! Our services are designed to support everyone — from complete beginners to experienced professionals. Our educational programs are specifically crafted to build solid foundations.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How can I contact INFINEX?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>You can reach us through our contact form on this website, via email, WhatsApp, or through our social media channels. We respond promptly to all inquiries.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Are your trading services guaranteed to generate profits?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p><strong>No.</strong> Trading inherently involves risk, and profits are never guaranteed. INFINEX provides educational resources, market insights, and professional guidance — but all trading decisions and outcomes remain the responsibility of the individual. We encourage responsible participation and thorough understanding before engaging in any trading activity.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contact Us</span>
+                <h2 class="section-title">Let's Start Your <span class="gradient-text">Journey</span></h2>
+                <p class="section-subtitle">Ready to take your business to the next level? Get in touch with our team today.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>We'd love to hear from you. Reach out through any of the channels below.</p>
+
+                    <div class="contact-methods">
+                        <a href="mailto:info@infinex.com" class="contact-method">
+                            <div class="method-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <span>Email Us</span>
+                                <strong>info@infinex.com</strong>
+                            </div>
+                            <i class="fas fa-arrow-right method-arrow"></i>
+                        </a>
+                        <a href="https://wa.me/94700000000" target="_blank" class="contact-method whatsapp">
+                            <div class="method-icon"><i class="fab fa-whatsapp"></i></div>
+                            <div>
+                                <span>WhatsApp</span>
+                                <strong>+94 70 000 0000</strong>
+                            </div>
+                            <i class="fas fa-arrow-right method-arrow"></i>
+                        </a>
+                        <a href="tel:+94700000000" class="contact-method">
+                            <div class="method-icon"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <span>Call Us</span>
+                                <strong>+94 70 000 0000</strong>
+                            </div>
+                            <i class="fas fa-arrow-right method-arrow"></i>
+                        </a>
+                        <div class="contact-method">
+                            <div class="method-icon"><i class="fas fa-location-dot"></i></div>
+                            <div>
+                                <span>Visit Us</span>
+                                <strong>Colombo, Sri Lanka</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                            <span class="error-message"></span>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                                <span class="error-message"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                                <span class="error-message"></span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Interested In *</label>
+                            <select id="service" name="service" required>
+                                <option value="">Select a service</option>
+                                <option value="trading">Trading Services</option>
+                                <option value="consultancy">Business Consultancy</option>
+                                <option value="digital">Digital Business Services</option>
+                                <option value="education">Financial Education</option>
+                                <option value="other">Other Business Services</option>
+                            </select>
+                            <span class="error-message"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <span class="error-message"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                        <div class="form-success" id="formSuccess">
+                            <i class="fas fa-check-circle"></i>
+                            <p>Thank you! Your message has been received. We'll get back to you soon.</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="nav-logo">
+                        <svg viewBox="0 0 120 60" class="logo-svg">
+                            <defs>
+                                <linearGradient id="footerLogoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#1769FF"/>
+                                    <stop offset="100%" stop-color="#D6AD60"/>
+                                </linearGradient>
+                            </defs>
+                            <path d="M10 30 C10 20 18 12 28 12 C38 12 46 20 46 30 C46 40 38 48 28 48 C18 48 10 40 10 30 M24 30 C24 20 32 12 42 12 C52 12 60 20 60 30 C60 40 52 48 42 48 C32 48 24 40 24 30" stroke="url(#footerLogoGrad)" stroke-width="2.5" fill="none"/>
+                            <path d="M35 48 L35 12 M25 22 L35 12 L45 22" stroke="#D6AD60" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                        </svg>
+                        <span class="logo-text">INFINEX</span>
+                    </a>
+                    <p class="footer-tagline">Your Gateway to Growth.</p>
+                    <p class="footer-desc">Empowering Sri Lankan businesses with professional trading, consultancy, and digital services.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#why">Why Choose Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Trading Services</a></li>
+                        <li><a href="#services">Business Consultancy</a></li>
+                        <li><a href="#services">Digital Business</a></li>
+                        <li><a href="#services">Financial Education</a></li>
+                        <li><a href="#services">Custom Solutions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> info@infinex.com</li>
+                        <li><i class="fas fa-phone"></i> +94 70 000 0000</li>
+                        <li><i class="fas fa-location-dot"></i> Colombo, Sri Lanka</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 INFINEX. All rights reserved. Founded by Nenuka Silva.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+
+            <div class="footer-disclaimer">
+                <p><strong>Disclaimer:</strong> INFINEX provides educational and consultancy services. Trading involves substantial risk and profits are never guaranteed. We do not offer regulated financial services or investment advice unless explicitly authorized. All decisions are the responsibility of the individual.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ WHATSAPP FLOATING BUTTON ============ -->
+    <a href="https://wa.me/94700000000" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us</span>
+    </a>
+
+    <!-- ============ BACK TO TOP ============ -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
